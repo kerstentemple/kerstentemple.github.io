@@ -42,3 +42,8 @@ CUSTOMIZE
 
 The original artwork is represented by optimized WebP versions of images found
 in the uploaded project folder. The artwork is not AI-generated.
+
+DARK MODE EDITION
+-----------------
+Backgrounds, cards, links, forms, navigation and footer were adapted for a warm, accessible dark palette.
+Update color variables in assets/css/style.css to customize the theme.
